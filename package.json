@@ -1,0 +1,36 @@
+{
+  "name": "iris-artifact-sdk",
+  "version": "1.0.0",
+  "description": "A SDK to develop html/js artifacts for Iris framework",
+  "keywords": [
+    "dashboards",
+    "iris",
+    "sdk"
+  ],
+  "homepage": "https://github.com/v-skolder/iris-artifact-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/v-skolder/iris-artifact-sdk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/v-skolder/iris-artifact-sdk.git"
+  },
+  "license": "MIT",
+  "author": "v-skolder",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
