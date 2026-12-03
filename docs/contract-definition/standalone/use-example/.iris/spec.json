@@ -1,0 +1,36 @@
+{
+    "dashboard": {
+        "id": "balance-dashboard",
+        "name": "Balance Dashboard",
+        "description": "A dashboard to display balance information",
+        "version": "1.0.0"
+    },
+    "dataSources": [
+        {
+            "id": "balance-dashboard-data",
+            "partitions": [
+                {
+                    "file_name": "64619f52c1e22c23e9954c49b32469aa3394d4b9.json", 
+                    "values": {"year_month": "202611"}
+                },
+                {
+                    "file_name": "9ed1145e7a9c626b275fa470cccbbf8344e76fd5.json", 
+                    "values": {"year_month": "202610"}
+                }
+            ]
+        },
+        {
+            "id": "forecast-dashboard-data",
+            "partitions": [
+                {
+                    "file_name": "924a0e590b3441565f299d3a0ef1c46db2db7653.json", 
+                    "values": {"year_month": "202612"}
+                },
+                {
+                    "file_name": "459b3c99a515bb68ddf1852e13ef8d06cf76e891.json", 
+                    "values": {"year_month": "202701"}
+                }
+            ]
+        }
+    ]
+}
